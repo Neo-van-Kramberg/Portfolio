@@ -1,23 +1,77 @@
 /* General styling */
 * {
-  margin: 10;
-  padding: 10;
+  margin: 0;
+  padding: 0;
   box-sizing: border-box;
   font-family: "Instrument Sans", sans-serif;
   scroll-behavior: smooth;
   list-style: none;
+}
+
+body {
   background-color: #1D1C36;
+  font-family: "Instrument Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400; /* Replace with your desired weight */
+  font-style: normal;
+  font-variation-settings: "wdth" 87.5; /* Replace with your desired width */
+}
+
+.navbar
+{
+  border-radius: 50px;
+  padding: 6px;
+  width: fit-content;
+  margin: 40px auto 0 auto;
+}
+
+.nav-links
+{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.nav-links a {
+  display: block;
+  text-decoration: none;
+  color: #FBE1D7;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 12px 32px;
+  border-radius: 50px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover State & Active State */
+.nav-links a:hover,
+.nav-links a.active {
+  background-color: #FBE1D7; /* Using your theme's pink/beige color */
+  color: #1D1C36; /* Dark text color for contrast */
 }
 
 p {
-  color: ;
+  color: #FBE1D7;
+}
+
+.about-text {
+  font-size: 64px;
+  padding: 5%;
+  
 }
 /*Heading 1*/
 h1 {
   font-size: 32px;
+  color: #FBE1D7;
 }
 
 /*Heading 2*/
 h2 {
   font-size: 20px;
+  color: #FBE1D7;
 }
+
+h3 {
+  color: #FBE1D7;
+}
+

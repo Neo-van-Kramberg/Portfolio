@@ -5,51 +5,62 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Neo van Kramberg Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@40,400,0,0&icon_names=help" />
 </head>
 <body>
 
     <!--Header-->
     <header class="header">
-        <ul class="nav-links">
-            <li>
-                <a href="#who am I?">Who am I?</a>
-            </li>
-            <li>
-                <a href="#stack">Stack</a>
-            </li>
-            <li>
-                <a href="#projects">Projects</a>
-            </li>
-            <li>
-                <a href="">Contact</a>
-            </li>
-
-        </ul>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about-me">About me</a></li>
+                <li><a href="#projects">Project</a></li>
+                <li><a href="#tech-stack">Tech Stack</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
     </header>
-
-   
-    
-    
 
     <br>
 
-    <p>Neo van Kramberg</p>
-    <p>Full-Stack Web Developer</p>
-    <p>I build responsive website for your business needs</p>
+    <!--Introduction-->
+    <section id="intro" class="intro">
+        <div class="introduction-container">
+            <img src="/images/profile_pic.jpeg"
+            <div class="info-box">
+                <div class="text">
+                    <h3>Neo van Kramberg</h3>
+                    <h1>Full-Stack Web Developer</h1>
+                    <h3>I build responsive website for your business needs</h3>
+                </div>
+                <div class="btn-group">
+                    <div class="btn"> Download CV </div>
+                    <div class="btn">
+                        <img src="/images/github-icon.svg">
+                    </div>
+                    <div class="btn">
+                        <img src="/images/indeed-icon.svg">
+                    </div>
+                    <div class="btn">
+                        <img src="/images/linkedin-icon.svg">
+                    </div>
+                </div>
 
-    <button>Download CV</button>
-    <button>Github</button>
-    <button>LinkedIn</button>
-    <button>InDeed</button>
-    <br><br>
+            </div>
+        </div>
+    </section>
 
     <!--About page-->
-    <h1>Who am I?</h1>
+    <h1 id="about-me">Who am I?</h1>
 
-    <p>Hi, I’m Neo, a full-stack web developer based in Pretoria. I turn ideas into clean, responsive websites and practical web apps that help businesses look professional online. I’m familiar with AI tools like Claude, DeepSeek and Gemini. I’m currently studying at Rosebank College and open to freelance work, internships, and junior developer opportunities. </p>
+    <p class="about-text">Hi, I’m Neo, a full-stack web developer based in Pretoria. I turn ideas into clean, responsive websites and practical web apps that help businesses look professional online. I’m familiar with AI tools like Claude, DeepSeek and Gemini. I’m currently studying at Rosebank College and open to freelance work, internships, and junior developer opportunities. </p>
 
     <!--Skill & tool page-->
-    <h1>Tech stack</h1>
+    <h1 id="tech-stack">Tech stack</h1>
 
     <h2>Languages</h2>
     <p>HTML</p>
@@ -73,7 +84,7 @@
     <p>VS CODE</p>
 
     <!--Projects-->
-    <h2 style="font-size: small;">Projects</h2>
+    <h2 id="projects">Projects</h2>
     <p>Project 1</p>
     <button>project 1</button>
     <p>Project 2</p>
@@ -83,7 +94,7 @@
 
     
     <!--Contact page-->
-    <h2 style="font-size: small;">Let's get in Contact</h2>
+    <h2 id="contact">Let's get in Contact</h2>
     <form>
         <fieldset>Name</fieldset>
     </form>
