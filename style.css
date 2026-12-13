@@ -1,0 +1,23 @@
+/* General styling */
+* {
+  margin: 10;
+  padding: 10;
+  box-sizing: border-box;
+  font-family: "Instrument Sans", sans-serif;
+  scroll-behavior: smooth;
+  list-style: none;
+  background-color: #1D1C36;
+}
+
+p {
+  color: ;
+}
+/*Heading 1*/
+h1 {
+  font-size: 32px;
+}
+
+/*Heading 2*/
+h2 {
+  font-size: 20px;
+}
